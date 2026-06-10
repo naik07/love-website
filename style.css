@@ -1,0 +1,65 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#ffe6eb;
+    text-align:center;
+}
+
+.hero{
+    background:#ff4d6d;
+    color:white;
+    padding:40px;
+}
+
+.gallery{
+    margin:20px;
+}
+
+.gallery img{
+    width:250px;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    margin:10px;
+}
+
+#reasons-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    width:250px;
+    height:150px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:10px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    background:#ffccd5;
+}
+.heart{
+    position:fixed;
+    color:red;
+    font-size:25px;
+    animation:float 5s linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+    }
+    to{
+        transform:translateY(-100px);
+    }
+}
